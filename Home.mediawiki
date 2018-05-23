@@ -2,7 +2,7 @@ Welcome to the APP-INTERNET-Online_Software_2 wiki!
 
 [https://github.com/OS2World/APP-INTERNET-Online_Software_2/raw/master/OnlineSoftware2.png]
 
-[[image:Sign.png|600px|center]]
+[[image:https://github.com/OS2World/APP-INTERNET-Online_Software_2/raw/master/OnlineSoftware2.png|600px|center]]
 
 ==Download==
 * [https://github.com/OS2World/APP-INTERNET-Online_Software_2/releases Not Available Yet]
