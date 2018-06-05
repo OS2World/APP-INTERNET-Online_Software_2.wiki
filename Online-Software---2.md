@@ -1,5 +1,3 @@
-# Welcome Online Software / 2
-
 ##Summary
 Online Software / 2 is not intended to be an installer (there are plenty already available) itself, but it present you with information about new and updated software from various sources in one place.
 It should also (when implemented) be able to launch / download software depending on the installation technique provided with each record.
