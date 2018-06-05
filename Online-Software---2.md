@@ -24,6 +24,7 @@ The title for each record act as a link to the web site page (launch the web bro
 ## Prerequisites
 DrCtl017.dll - to attach window on window and image viewer (Chris Wolgemuth)
   https://www.os2world.com/wiki/index.php/DrDialog_Control 
+
 rxImgSize - for image processing to retrieve image size (Jan-Erik Lärka)
   https://github.com/OS2World/LIB-REXX-RxImgSize
 
