@@ -1,6 +1,6 @@
 1. The first button let you reload the current records
 1. Arrow button to the left list categories available to choose from
-1. The input field search (Google like) within the records retrieved as you type in at least 3 characters
+1. The input field search within the records retrieved as you type in at least 3 characters
 1. Search results are available in the drop down list controlled with the button to the right
 1. Clear search field with the empty button
 1. The title of each record is a clickable link that open the corresponding full web page on http://ecsoft2.org
