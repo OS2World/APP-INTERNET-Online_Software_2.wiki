@@ -1,4 +1,4 @@
 1. The title of each record is a clickable link that open the corresponding full web page on http://ecsoft2.org
 1. Each preview image can be clicked and open up a larger example image for you.
 1. Click the link under the preview image to Copy url to clipboard, Create url on desktop or Download the link ( to %HOME%\.Cache\Downloads )
-1. Change settings how to handle links an toolbar button size
+1. Change settings how to handle links and toolbar button size
