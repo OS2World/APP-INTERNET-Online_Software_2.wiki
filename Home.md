@@ -29,6 +29,10 @@ DrCtl017.dll - to attach window on window and image viewer (Chris Wolgemuth)
 rxImgSize - for image processing to retrieve image size (Jan-Erik Lärka)
   https://github.com/OS2World/LIB-REXX-RxImgSize
 
+GBM - the image manipulation engine that support a large number of image formats (Heiko Nitzsche)
+  https://ecsoft2.org/generalised-bitmap-module-gbm
+
+Note! GBM¹
 
 ==Download==
 * [https://github.com/OS2World/APP-INTERNET-Online_Software_2/bin Prerelease binaries for developer evaluation]
